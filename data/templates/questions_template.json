@@ -1,0 +1,37 @@
+{
+  "questions": [
+    {
+      "subject_id": 1,
+      "grade_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": 3,
+      "stem": "What is 2 + 2?",
+      "options": ["3", "4", "5", "6"],
+      "correct_answer": "4",
+      "solution_explanation": "The sum of 2 and 2 is 4.",
+      "concept_ids": [1]
+    },
+    {
+      "subject_id": 1,
+      "grade_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": 4,
+      "stem": "What is 5 × 7?",
+      "options": ["30", "35", "40", "45"],
+      "correct_answer": "35",
+      "solution_explanation": "5 times 7 equals 35.",
+      "concept_ids": [4]
+    },
+    {
+      "subject_id": 1,
+      "grade_id": 1,
+      "question_type": "true_false",
+      "difficulty": 2,
+      "stem": "Is 10 greater than 8?",
+      "options": ["True", "False"],
+      "correct_answer": "True",
+      "solution_explanation": "10 is indeed greater than 8.",
+      "concept_ids": [1]
+    }
+  ]
+}

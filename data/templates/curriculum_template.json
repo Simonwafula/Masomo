@@ -1,0 +1,56 @@
+{
+  "curriculum": {
+    "name": "Curriculum Name",
+    "code": "CODE",
+    "description": "Curriculum description",
+    "country": "Kenya"
+  },
+  "subjects": [
+    {
+      "name": "Subject Name",
+      "code": "SUBJ",
+      "description": "Subject description"
+    }
+  ],
+  "grades": [
+    {
+      "name": "Grade 1",
+      "level": 1,
+      "description": "First grade"
+    }
+  ],
+  "strands": [
+    {
+      "subject_code": "SUBJ",
+      "grade_level": 1,
+      "name": "Strand Name",
+      "code": "STR-01",
+      "description": "Strand description",
+      "order": 1
+    }
+  ],
+  "substrands": [
+    {
+      "strand_code": "STR-01",
+      "name": "Substrand Name",
+      "code": "STR-01-SS01",
+      "description": "Substrand description",
+      "order": 1
+    }
+  ],
+  "concepts": [
+    {
+      "substrand_code": "STR-01-SS01",
+      "name": "Concept Name",
+      "code": "STR-01-SS01-C01",
+      "description": "Concept description",
+      "order": 1
+    }
+  ],
+  "prerequisites": [
+    {
+      "concept_code": "STR-01-SS01-C02",
+      "prereq_concept_code": "STR-01-SS01-C01"
+    }
+  ]
+}
