@@ -1,6 +1,7 @@
 """
 Pytest configuration and fixtures.
 """
+
 import pytest
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
@@ -8,17 +9,22 @@ from sqlalchemy.orm import sessionmaker
 from app.core.database import Base
 from app.core.security import get_password_hash
 from app.models.user import User, UserRole, StudentProfile
-from app.models.curriculum import Curriculum, Subject, Grade, Strand, Substrand, Concept, ConceptPrerequisite
+from app.models.curriculum import (
+    Curriculum,
+    Subject,
+    Grade,
+    Strand,
+    Substrand,
+    Concept,
+    ConceptPrerequisite,
+)
 from app.models.content import Question, QuestionConcept, QuestionType
 
 
 # Use SQLite for testing
 TEST_DATABASE_URL = "sqlite:///./test.db"
 
-engine = create_engine(
-    TEST_DATABASE_URL,
-    connect_args={"check_same_thread": False}
-)
+engine = create_engine(TEST_DATABASE_URL, connect_args={"check_same_thread": False})
 TestingSessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
 
 

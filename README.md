@@ -12,10 +12,10 @@ Masomo (Swahili for "lessons/studies") is an adaptive learning platform designed
 
 | Layer | Technology |
 |-------|------------|
-| Backend | FastAPI + SQLAlchemy + Alembic |
+| Backend | Django 5.0 + Django REST Framework |
 | Database | PostgreSQL |
 | Frontend | Next.js 14 (App Router) + Tailwind CSS |
-| Auth | JWT (access + refresh tokens) |
+| Auth | JWT (djangorestframework-simplejwt) |
 | Containerization | Docker + Docker Compose |
 
 ## Quick Start
@@ -60,13 +60,13 @@ pip install -r requirements.txt
 cp ../.env.example .env
 
 # Run database migrations
-alembic upgrade head
+python manage.py migrate
 
 # Seed the database
 python seed.py
 
 # Start the server
-uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
+python manage.py runserver 0.0.0.0:8000
 ```
 
 #### Frontend
